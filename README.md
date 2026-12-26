@@ -21,7 +21,7 @@ I'm a student from Charleroi, Belgium, preparing for the civil engineering entra
     <td valign="top">
       <h3><a href="https://github.com/Mohand-Akli/Personal-Chess-Coach">Personal Chess Coach</a></h3>
       <p>It reads your chess.com games, reviews them with Stockfish on your own device, and tells you what to work on next.</p>
-      <p>It installs in one click on Mac, Windows, iPhone and iPad, and there is an Android app too.</p>
+      <p>It installs in one click on Mac, Windows, Android, iPhone and iPad.</p>
       <p><code>Python</code> <code>JavaScript</code> <code>Stockfish</code> <code>WebAssembly</code></p>
       <p><b><a href="https://mohand-akli.github.io/Personal-Chess-Coach/">Try it in your browser</a></b></p>
     </td>
